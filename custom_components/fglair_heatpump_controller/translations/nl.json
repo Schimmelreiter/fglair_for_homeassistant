@@ -44,6 +44,21 @@
       "op_status": {
         "name": "Bedrijfsstatus"
       }
+    },
+    "climate": {
+      "fglair": {
+        "state_attributes": {
+          "fan_mode": {
+            "state": {
+              "auto": "Automatisch",
+              "low": "Laag",
+              "medium": "Middel",
+              "high": "Hoog",
+              "quiet": "Stil"
+            }
+          }
+        }
+      }
     }
   }
 }

@@ -44,6 +44,21 @@
       "op_status": {
         "name": "Operation status"
       }
+    },
+    "climate": {
+      "fglair": {
+        "state_attributes": {
+          "fan_mode": {
+            "state": {
+              "auto": "Auto",
+              "low": "Low",
+              "medium": "Medium",
+              "high": "High",
+              "quiet": "Quiet"
+            }
+          }
+        }
+      }
     }
   }
 }

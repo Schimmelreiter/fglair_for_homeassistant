@@ -1,5 +1,7 @@
 # FGLair&trade; integration for homeassistant
 
+> **Fork of [bigmoby/fglair_for_homeassistant](https://github.com/bigmoby/fglair_for_homeassistant)** (version 0.5.0.9): the current upstream state plus changes that are proposed upstream or kept here: the `Unit connection` sensor (#369), the diagnostics download (#370), the native temperature properties of Home Assistant 2026.11 (#366, so Home Assistant 2026.11 or newer is required) and the fan mode `quiet` instead of `diffuse`, with translations and icons.
+
 [![GitHub Release][releases-shield]][releases]
 ![Project Stage][project-stage-shield]
 [![License][license-shield]](LICENSE.md)
